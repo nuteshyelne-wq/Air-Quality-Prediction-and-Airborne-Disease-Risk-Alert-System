@@ -1,0 +1,16 @@
+# AeroGuard AI - Phase 1 Requirements
+numpy>=1.22.0
+tensorflow>=2.12.0
+scikit-learn~=1.9.0
+joblib>=1.3.0
+pandas>=2.0.0
+requests>=2.28.0
+pyserial>=3.5
+shap>=0.44.0
+
+# Visualization (Optional)
+streamlit>=1.28.0
+plotly>=5.15.0
+
+# Configuration
+pyyaml>=6.0
